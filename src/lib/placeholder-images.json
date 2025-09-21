@@ -1,3 +1,11 @@
+
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "importer-hero",
+      "description": "A hero image for the data importer screen.",
+      "imageUrl": "https://picsum.photos/seed/1/1200/400",
+      "imageHint": "education library"
+    }
+  ]
 }
